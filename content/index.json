@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-17",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-17/vllm-sglang-daily.md"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "skills-daily-picks",
+    "title": "Skills 每日推荐",
+    "path": "content/2026-12-17/skills-daily-picks.md"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "github-emerging-daily",
+    "title": "GitHub 新兴项目每日推荐",
+    "path": "content/2026-12-17/github-emerging-daily.md"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2026-12-17/daily-ai-products.md"
+  }
+]
