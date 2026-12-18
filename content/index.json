@@ -18,6 +18,12 @@
     "path": "content/2026-12-18/hf-new-models-daily.md"
   },
   {
+    "date": "2026-12-18",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-18/vllm-sglang-daily.md"
+  },
+  {
     "date": "2026-12-17",
     "slug": "daily-ai-products",
     "title": "每日新 AI 产品",
