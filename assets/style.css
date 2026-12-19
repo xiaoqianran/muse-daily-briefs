@@ -1,14 +1,15 @@
 :root{color-scheme:light dark;--fg:#1a1a1a;--bg:#fff;--muted:#666;--border:#e3e3e3;--accent:#2563eb}
 @media(prefers-color-scheme:dark){:root{--fg:#e8e8e8;--bg:#111;--muted:#999;--border:#333;--accent:#6ea8fe}}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--fg);background:var(--bg);line-height:1.7}
-header{padding:24px 20px 12px;max-width:1200px;margin:0 auto}
-h1{margin:0 0 4px;font-size:28px}.sub{color:var(--muted);margin:0 0 14px}
-#search{width:100%;max-width:420px;padding:9px 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg);font-size:15px}
-main{display:grid;grid-template-columns:300px 1fr;gap:24px;max-width:1200px;margin:0 auto;padding:12px 20px 40px}
-@media(max-width:760px){main{grid-template-columns:1fr}}
-#list{display:flex;flex-direction:column;gap:2px;align-content:start}
-#list .date{font-weight:700;margin:16px 0 6px;color:var(--muted);font-size:14px}
-#list button{text-align:left;padding:9px 12px;border:1px solid transparent;border-radius:8px;background:none;color:var(--fg);cursor:pointer;font-size:15px}
+header{padding:24px 20px 4px;max-width:1200px;margin:0 auto}
+h1{margin:0 0 4px;font-size:28px}.sub{color:var(--muted);margin:0}
+main{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start;max-width:1200px;margin:0 auto;padding:12px 20px 40px}
+#sidebar{display:flex;flex-direction:column;gap:10px;min-height:0}
+#search{flex:none;width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg);font-size:15px}
+#list{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:4px;display:flex;flex-direction:column;gap:2px;align-content:start}
+#list .date{position:sticky;top:0;z-index:1;background:var(--bg);font-weight:700;margin:10px 0 2px;padding:6px 0 4px;color:var(--muted);font-size:14px}
+#list .date:first-child{margin-top:0}
+#list button{flex:none;text-align:left;padding:9px 12px;border:1px solid transparent;border-radius:8px;background:none;color:var(--fg);cursor:pointer;font-size:15px}
 #list button:hover{border-color:var(--border)}#list button.active{border-color:var(--accent);color:var(--accent)}
 #reader{min-width:0;overflow-wrap:anywhere}
 #reader pre{white-space:pre-wrap;background:rgba(127,127,127,.12);padding:14px;border-radius:8px;overflow-x:auto}
@@ -19,3 +20,17 @@ main{display:grid;grid-template-columns:300px 1fr;gap:24px;max-width:1200px;marg
 .hint{color:var(--muted)}
 footer{max-width:1200px;margin:0 auto;padding:16px 20px 32px;color:var(--muted);font-size:14px}
 footer a{color:var(--accent)}
+/* 桌面端整页定高：侧边导航固定不动，搜索框常驻，列表与正文各自独立滚动 */
+@media(min-width:761px){
+  body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+  header{flex:none;width:100%;padding:16px 20px 6px}
+  h1{font-size:24px}
+  main{flex:1;min-height:0;width:100%;align-items:stretch;padding-bottom:16px}
+  #reader{overflow-y:auto;min-height:0;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px}
+  footer{flex:none;width:100%;padding:8px 20px 12px}
+}
+/* 移动端恢复整页滚动，侧栏限高独立滚动，避免列表把正文顶远 */
+@media(max-width:760px){
+  main{grid-template-columns:1fr}
+  #list{flex:none;max-height:42vh;max-height:42dvh;border-bottom:1px solid var(--border);padding-bottom:8px}
+}
