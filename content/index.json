@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-19",
+    "slug": "ai-tech-daily-brief",
+    "title": "AI 技术每日简报",
+    "path": "content/2026-12-19/ai-tech-daily-brief.md"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "comfyui-daily-watch",
+    "title": "ComfyUI 每日新模型与社区插件",
+    "path": "content/2026-12-19/comfyui-daily-watch.md"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "github-emerging-daily",
+    "title": "GitHub 新兴项目每日推荐",
+    "path": "content/2026-12-19/github-emerging-daily.md"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "hf-new-models-daily",
+    "title": "Hugging Face 新模型日报",
+    "path": "content/2026-12-19/hf-new-models-daily.md"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-19/vllm-sglang-daily.md"
+  },
+  {
     "date": "2026-12-18",
     "slug": "ai-tech-daily-brief",
     "title": "AI 技术每日简报",
