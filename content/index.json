@@ -31,6 +31,12 @@
   },
   {
     "date": "2026-12-19",
+    "slug": "daily-video-craft",
+    "title": "每日视频创作学习",
+    "path": "content/2026-12-19/daily-video-craft.md"
+  },
+  {
+    "date": "2026-12-19",
     "slug": "github-emerging-daily",
     "title": "GitHub 新兴项目每日推荐",
     "path": "content/2026-12-19/github-emerging-daily.md"
