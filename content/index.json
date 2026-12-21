@@ -31,6 +31,12 @@
   },
   {
     "date": "2026-12-21",
+    "slug": "daily-learning-lesson",
+    "title": "学习线每日一课",
+    "path": "content/2026-12-21/daily-learning-lesson.md"
+  },
+  {
+    "date": "2026-12-21",
     "slug": "daily-prompt-picks",
     "title": "每日提示词精选",
     "path": "content/2026-12-21/daily-prompt-picks.md"
