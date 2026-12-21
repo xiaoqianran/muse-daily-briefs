@@ -19,6 +19,12 @@
   },
   {
     "date": "2026-12-21",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2026-12-21/daily-ai-products.md"
+  },
+  {
+    "date": "2026-12-21",
     "slug": "daily-prompt-picks",
     "title": "每日提示词精选",
     "path": "content/2026-12-21/daily-prompt-picks.md"
