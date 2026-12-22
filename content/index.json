@@ -13,6 +13,12 @@
   },
   {
     "date": "2026-12-22",
+    "slug": "github-emerging-daily",
+    "title": "GitHub 新兴项目每日推荐",
+    "path": "content/2026-12-22/github-emerging-daily.md"
+  },
+  {
+    "date": "2026-12-22",
     "slug": "hf-new-models-daily",
     "title": "Hugging Face 新模型日报",
     "path": "content/2026-12-22/hf-new-models-daily.md"
