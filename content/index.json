@@ -19,6 +19,12 @@
   },
   {
     "date": "2026-12-23",
+    "slug": "daily-frontend-uiux",
+    "title": "每日前端 UI/UX 描述学习",
+    "path": "content/2026-12-23/daily-frontend-uiux.md"
+  },
+  {
+    "date": "2026-12-23",
     "slug": "daily-prompt-picks",
     "title": "每日提示词精选",
     "path": "content/2026-12-23/daily-prompt-picks.md"
