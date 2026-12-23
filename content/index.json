@@ -49,6 +49,12 @@
   },
   {
     "date": "2026-12-23",
+    "slug": "hn-daily-picks",
+    "title": "Hacker News 每日精选",
+    "path": "content/2026-12-23/hn-daily-picks.md"
+  },
+  {
+    "date": "2026-12-23",
     "slug": "skills-daily-picks",
     "title": "Skills 每日推荐",
     "path": "content/2026-12-23/skills-daily-picks.md"
