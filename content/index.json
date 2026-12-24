@@ -25,6 +25,12 @@
   },
   {
     "date": "2026-12-24",
+    "slug": "skills-daily-picks",
+    "title": "Skills 每日推荐",
+    "path": "content/2026-12-24/skills-daily-picks.md"
+  },
+  {
+    "date": "2026-12-24",
     "slug": "vllm-sglang-daily",
     "title": "vLLM / SGLang 每日追踪",
     "path": "content/2026-12-24/vllm-sglang-daily.md"
