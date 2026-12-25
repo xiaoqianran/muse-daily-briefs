@@ -13,9 +13,21 @@
   },
   {
     "date": "2026-12-25",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2026-12-25/daily-ai-products.md"
+  },
+  {
+    "date": "2026-12-25",
     "slug": "daily-frontend-uiux",
     "title": "每日前端 UI/UX 描述学习",
     "path": "content/2026-12-25/daily-frontend-uiux.md"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "daily-learning-lesson",
+    "title": "学习线每日一课",
+    "path": "content/2026-12-25/daily-learning-lesson.md"
   },
   {
     "date": "2026-12-25",
@@ -40,6 +52,18 @@
     "slug": "github-emerging-daily",
     "title": "GitHub 新兴项目每日推荐",
     "path": "content/2026-12-25/github-emerging-daily.md"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "hf-new-models-daily",
+    "title": "Hugging Face 新模型日报",
+    "path": "content/2026-12-25/hf-new-models-daily.md"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "hn-daily-picks",
+    "title": "Hacker News 每日精选",
+    "path": "content/2026-12-25/hn-daily-picks.md"
   },
   {
     "date": "2026-12-25",
