@@ -12,6 +12,12 @@
     "path": "content/2026-12-25/comfyui-daily-watch.md"
   },
   {
+    "date": "2026-12-25",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-25/vllm-sglang-daily.md"
+  },
+  {
     "date": "2026-12-24",
     "slug": "ai-tech-daily-brief",
     "title": "AI 技术每日简报",
