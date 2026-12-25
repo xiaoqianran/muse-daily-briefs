@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-25",
+    "slug": "ai-tech-daily-brief",
+    "title": "AI 技术每日简报",
+    "path": "content/2026-12-25/ai-tech-daily-brief.md"
+  },
+  {
+    "date": "2026-12-25",
     "slug": "comfyui-daily-watch",
     "title": "ComfyUI 每日新模型与社区插件",
     "path": "content/2026-12-25/comfyui-daily-watch.md"
