@@ -13,9 +13,51 @@
   },
   {
     "date": "2026-12-27",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2026-12-27/daily-ai-products.md"
+  },
+  {
+    "date": "2026-12-27",
     "slug": "daily-frontend-uiux",
     "title": "每日前端 UI/UX 描述学习",
     "path": "content/2026-12-27/daily-frontend-uiux.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "daily-prompt-picks",
+    "title": "每日提示词精选",
+    "path": "content/2026-12-27/daily-prompt-picks.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "daily-video-craft",
+    "title": "每日视频创作学习",
+    "path": "content/2026-12-27/daily-video-craft.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "github-emerging-daily",
+    "title": "GitHub 新兴项目每日推荐",
+    "path": "content/2026-12-27/github-emerging-daily.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "hf-new-models-daily",
+    "title": "Hugging Face 新模型日报",
+    "path": "content/2026-12-27/hf-new-models-daily.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "skills-daily-picks",
+    "title": "Skills 每日推荐",
+    "path": "content/2026-12-27/skills-daily-picks.md"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-27/vllm-sglang-daily.md"
   },
   {
     "date": "2026-12-26",
