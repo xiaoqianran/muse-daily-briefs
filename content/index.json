@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-28",
+    "slug": "agentscape-competitor-radar",
+    "title": "AgentScape 竞品雷达",
+    "path": "content/2026-12-28/agentscape-competitor-radar.md"
+  },
+  {
+    "date": "2026-12-28",
     "slug": "ai-tech-daily-brief",
     "title": "AI 技术每日简报",
     "path": "content/2026-12-28/ai-tech-daily-brief.md"
