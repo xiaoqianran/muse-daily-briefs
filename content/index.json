@@ -18,6 +18,12 @@
     "path": "content/2026-12-29/hf-new-models-daily.md"
   },
   {
+    "date": "2026-12-29",
+    "slug": "vllm-sglang-daily",
+    "title": "vLLM / SGLang 每日追踪",
+    "path": "content/2026-12-29/vllm-sglang-daily.md"
+  },
+  {
     "date": "2026-12-28",
     "slug": "agentscape-competitor-radar",
     "title": "AgentScape 竞品雷达",
