@@ -1,6 +1,6 @@
 # vLLM / SGLang 每日追踪 · 2026-12-30
 
-扫描范围：2026-12-29 10:04 至 12-30 10:04（北京时间），GitHub Search API 核对。vLLM 合并 PR 120 个（全取）、新 issue 44 个，入选 7 条；SGLang 合并 PR 110 个（全取）、新 issue 26 个，入选 8 条。两仓窗口内无新 release（已知最新 vLLM v0.36.0 / SGLang v1.0.1），以下均为 main 已合并或新开 issue，未进正式版。今日主线：SGLang Diffusion 把 MAGI-2 正式合入并补齐单卡 RTX PRO 6000 的 4-bit recipe；vLLM 侧是 Qwen4 去 trust-remote-code 与 Blackwell 量化路径补洞。
+扫描范围：2026-12-29 10:04 至 12-30 10:04（北京时间），GitHub Search API 核对。vLLM 合并 PR 120 个（全取）、新 issue 44 个，入选 5 条；SGLang 合并 PR 110 个（全取）、新 issue 26 个，入选 7 条。两仓窗口内无新 release（已知最新 vLLM v0.36.0 / SGLang v1.0.1），以下均为 main 已合并或新开 issue，未进正式版。今日主线：SGLang Diffusion 把 MAGI-2 正式合入并补齐单卡 RTX PRO 6000 的 4-bit recipe；vLLM 侧是 Qwen4 去 trust-remote-code 与 Blackwell 量化路径补洞。
 
 ## vLLM
 
