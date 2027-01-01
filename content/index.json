@@ -13,6 +13,12 @@
   },
   {
     "date": "2027-01-01",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2027-01-01/daily-ai-products.md"
+  },
+  {
+    "date": "2027-01-01",
     "slug": "daily-prompt-picks",
     "title": "每日提示词精选",
     "path": "content/2027-01-01/daily-prompt-picks.md"
