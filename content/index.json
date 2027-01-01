@@ -25,6 +25,12 @@
   },
   {
     "date": "2027-01-01",
+    "slug": "daily-learning-lesson",
+    "title": "学习线每日一课",
+    "path": "content/2027-01-01/daily-learning-lesson.md"
+  },
+  {
+    "date": "2027-01-01",
     "slug": "daily-prompt-picks",
     "title": "每日提示词精选",
     "path": "content/2027-01-01/daily-prompt-picks.md"
