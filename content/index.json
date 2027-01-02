@@ -25,6 +25,12 @@
   },
   {
     "date": "2027-01-02",
+    "slug": "daily-video-craft",
+    "title": "每日图片提示词与视频创作",
+    "path": "content/2027-01-02/daily-video-craft.md"
+  },
+  {
+    "date": "2027-01-02",
     "slug": "github-emerging-daily",
     "title": "GitHub 新兴项目每日推荐",
     "path": "content/2027-01-02/github-emerging-daily.md"
