@@ -19,6 +19,12 @@
   },
   {
     "date": "2027-01-02",
+    "slug": "skills-daily-picks",
+    "title": "Skills 每日推荐",
+    "path": "content/2027-01-02/skills-daily-picks.md"
+  },
+  {
+    "date": "2027-01-02",
     "slug": "vllm-sglang-daily",
     "title": "vLLM / SGLang / Basalt 每日追踪",
     "path": "content/2027-01-02/vllm-sglang-daily.md"
