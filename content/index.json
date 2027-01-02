@@ -13,6 +13,12 @@
   },
   {
     "date": "2027-01-02",
+    "slug": "daily-ai-products",
+    "title": "每日新 AI 产品",
+    "path": "content/2027-01-02/daily-ai-products.md"
+  },
+  {
+    "date": "2027-01-02",
     "slug": "github-emerging-daily",
     "title": "GitHub 新兴项目每日推荐",
     "path": "content/2027-01-02/github-emerging-daily.md"
