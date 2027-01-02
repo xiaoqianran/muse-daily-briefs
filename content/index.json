@@ -25,6 +25,12 @@
   },
   {
     "date": "2027-01-02",
+    "slug": "daily-learning-lesson",
+    "title": "每日论文精读",
+    "path": "content/2027-01-02/daily-learning-lesson.md"
+  },
+  {
+    "date": "2027-01-02",
     "slug": "daily-video-craft",
     "title": "每日图片提示词与视频创作",
     "path": "content/2027-01-02/daily-video-craft.md"
